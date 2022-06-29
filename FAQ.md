@@ -18,6 +18,12 @@ StarXpand SDK for React Native uses the custom native modules format which can h
 
 ---
 
+# [All] Integer value of StarIO10ErrorCode
+
+If you need to know the integer value of [StarIO10ErrorCode](https://star-m.jp/products/s_print/sdk/react-native-star-io10/manual/en/api-reference/star-io10-error-code/index.html) for debugging purposes, you can do so by referring to the [source code](https://github.com/star-micronics/react-native-star-io10/blob/42c87e74d5f555bf677a6d80c4cbb7a6c56b4d07/src/StarIO10ErrorCode.ts) of it.
+
+---
+
 # [Android] Error: Cannot access 'body': it is package-private in 'response'
 
 By the specification changed of `OkHttpClient`, the implementation of [StarIO10ValueConverter](https://github.com/star-micronics/react-native-star-io10/blob/master/android/src/main/java/com/stario10module/StarIO10ValueConverter.kt) class has changed between `react-native-star-io10` ver. 1.0.0 and that of ver. 1.1.0 or later.
