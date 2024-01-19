@@ -5,6 +5,9 @@ In particular, TSP100III series does not have built-in font data, so it is limit
 
 Instead, it will be needed to build up your document as images and add them to the print job with [actionPrintImage()](https://star-m.jp/products/s_print/sdk/react-native-star-io10/manual/en/api-reference/star-xpand-command/printer-builder/action-print-image.html) method.
 
+Sample code for generating images from text on React Native can be accessed below. This sample is available for iOS and Android platforms.
+[example/samples/printing_samples/Sample15_GraphicReceipt.tsx](https://github.com/star-micronics/react-native-star-io10/blob/d2d8fb65e8fcac4f069780284df30d41df4795bd/example/samples/printing_samples/Sample15_GraphicReceipt.tsx)
+
 ---
 
 # [All] Expo CLI
