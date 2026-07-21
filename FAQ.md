@@ -66,5 +66,7 @@ val oldString = response.body()?.string() // Using 'body(): ResponseBody()' is a
 # [Windows] Regarding the Discontinuation of Windows (UWP) Support
 
 This module has supported the Windows environment via React Native for Windows.
+
 However, with the release of React Native Windows version 0.82, the legacy "Paper" architecture has been completely removed, making the migration of all apps and modules to the "New Architecture" (Fabric) mandatory. Furthermore, the implementation language for native modules supported by the New Architecture is currently limited to C++; C#, which this module previously utilized, is not supported.
+
 In light of these policy changes by React Native for Windows, and following careful internal deliberation, we have decided to discontinue Windows support for this module. Instead, we are providing a solution that runs on the .NET Framework. The new StarXpand SDK for Windows is available [here](https://github.com/star-micronics/Starlabs-StarXpand-SDK-Windows).
